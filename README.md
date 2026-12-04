@@ -16,16 +16,7 @@ A local, end-to-end agentic RAG pipeline. It plans its retrieval, ranks its know
 
 ## Three kinds of knowledge, ranked by trust
 
-```mermaid
-flowchart LR
-    Q["User question"] --> I["1. Internal organizational context"]
-    I --> E["2. Live external knowledge<br/>(only with approval)"]
-    I --> P["Context-enriched prompt"]
-    E --> P
-    P --> L["Local LLM (Ollama)<br/>3. Own knowledge: last resort"]
-    L --> V["Evidence-grounding check"]
-    V --> A["Answer and support status"]
-```
+<img src="docs/RAG.png" alt="Agentic RAG architecture and governance diagram" style="max-width:100%;height:auto;">
 
 1. **Internal organizational context** comes first. The embeddings live in ChromaDB.
 2. **Live external knowledge** comes second, and only with approval.
