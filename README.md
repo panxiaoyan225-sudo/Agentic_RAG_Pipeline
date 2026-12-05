@@ -46,11 +46,10 @@ It is a **heuristic text-overlap check**. It is not a calibrated probability, no
 4. **Retrieve** relevant passages for a question.
 5. **Generate and evaluate** an answer with a local Ollama model and the text-overlap support check.
 
-Default inference model: `llama3.1:latest`
+Default inference model: `llama3.1:latest`.<br>The deployed pipeline separates the indexing and retrieval stages and uses incremental ingestion.
 
 ## Known limitations
 
-- This repository is a demonstration implementation. The real deployed pipeline separates the indexing and retrieval stages and uses incremental ingestion.
 - Chunk IDs come from the filename and chunk index, and `collection.add` does not replace an existing vector. If a file is edited but produces the same chunk IDs, stale chunks remain until the collection is explicitly re-indexed or refreshed.
 - The support check is lexical overlap only (see above).
 - Fine-tuning is a complementary option and is not implemented here. This repository implements RAG.
