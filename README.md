@@ -106,7 +106,6 @@ This repository is about **how an AI system retrieves and evaluates knowledge**.
 - [Agentic Data-to-Intelligence Engine](https://github.com/panxiaoyan225-sudo/AI-DataSuite): an agent-driven workflow that turns source data into decision-ready reports, with drift checks and human review.
 - [Reliable Human–AI Operating System](https://xiaoyanpan.com/Reliable_Human_AI_Operating_System_Arch.html): how responsibilities, knowledge boundaries, testing and human authority govern AI execution.
 
-> Technology enables retrieval.   
->Organizational context establishes relevance.  
-> Evidence constrains the answer.  
-> Humans remain responsible for how knowledge is used.  
+> Technology enables retrieval.  
+> Organization provides context.  
+> Human determines how that knowledge should be used. 
