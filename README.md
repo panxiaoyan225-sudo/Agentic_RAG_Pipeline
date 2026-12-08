@@ -16,7 +16,7 @@ A local, end-to-end agentic RAG pipeline. It plans its retrieval, ranks its know
 
 ## Three kinds of knowledge, ranked by trust
 
-<img src="docs/RAG.png" alt="Agentic RAG architecture and governance diagram" style="max-width:100%;height:auto;">
+<img src="docs/RAG.svg" alt="Agentic RAG architecture and governance diagram" style="max-width:100%;height:auto;">
 
 1. **Internal organizational context** comes first. The embeddings live in ChromaDB.
 2. **Live external knowledge** comes second, and only with approval.
