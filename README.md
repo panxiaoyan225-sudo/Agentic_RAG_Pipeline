@@ -46,11 +46,10 @@ It is a **heuristic text-overlap check**. It is not a calibrated probability, no
 4. **Retrieve** relevant passages for a question.
 5. **Generate and evaluate** an answer with a local Ollama model and the text-overlap support check.
 
-Default inference model: `llama3.1:latest`
+Default inference model: `llama3.1:latest`.<br>The deployed pipeline separates the indexing and retrieval stages and uses incremental ingestion.
 
 ## Known limitations
 
-- This repository is a demonstration implementation. The real deployed pipeline separates the indexing and retrieval stages and uses incremental ingestion.
 - Chunk IDs come from the filename and chunk index, and `collection.add` does not replace an existing vector. If a file is edited but produces the same chunk IDs, stale chunks remain until the collection is explicitly re-indexed or refreshed.
 - The support check is lexical overlap only (see above).
 - Fine-tuning is a complementary option and is not implemented here. This repository implements RAG.
@@ -106,7 +105,6 @@ This repository is about **how an AI system retrieves and evaluates knowledge**.
 - [Agentic Data-to-Intelligence Engine](https://github.com/panxiaoyan225-sudo/AI-DataSuite): an agent-driven workflow that turns source data into decision-ready reports, with drift checks and human review.
 - [Reliable Human–AI Operating System](https://xiaoyanpan.com/Reliable_Human_AI_Operating_System_Arch.html): how responsibilities, knowledge boundaries, testing and human authority govern AI execution.
 
-**Technology enables retrieval.**  
-**Organizational context establishes relevance.**  
-**Evidence constrains the answer.**  
-**Humans remain responsible for how knowledge is used.**
+> Technology enables retrieval.  
+> Organization provides context.  
+> Human determines how that knowledge should be used. 
