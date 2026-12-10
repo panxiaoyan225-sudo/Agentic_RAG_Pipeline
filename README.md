@@ -2,12 +2,8 @@
 
 *Knowledge-grounded agents. Better-informed actions.*
 
+I built this local, end-to-end agentic RAG pipeline to answer a core governance question:
 > How can agents use organizational knowledge while staying within defined evidence and access boundaries?
-
-
-
-**The agent decides how to retrieve. It does not decide which sources it may use.**
-
 
 ## Knowledge priority: trusted context first
 
@@ -39,10 +35,10 @@ The broader architecture extends the current retrieval foundation toward two com
 - **Retain experience:** selectively preserve validated, reusable knowledge from previous work.
 
 ### Dynamic Knowledge Flow
-<img src="docs/Dynamic_Knowledge_Flow.svg" alt=" Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;">
+<img src="docs/Dynamic_Knowledge_Flow.svg" alt="Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;">
 
 
-***The objective is not simply to give agents more information. It is to equip them with relevant, evolving knowledge that improves how they reason, decide and act.***
+***The objective is not simply to give agents more information. It is to equip them with relevant, evolving knowledge that improves how they reason, decide, and act.***
 
 <details>
 <summary><b>The local demonstration</b></summary>
