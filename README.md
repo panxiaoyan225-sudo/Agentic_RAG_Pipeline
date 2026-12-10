@@ -19,7 +19,7 @@ The agent follows a knowledge priority cascade:
 2. **Live external knowledge** — current information retrieved from external sources, only with approval.
 3. **Pretrained model knowledge** — general knowledge used as a fallback, not as a verified source for current organizational facts.
 
-**When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.**
+***When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.***
 
 ## What the agent does
 
