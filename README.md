@@ -45,7 +45,7 @@ The broader architecture extends the current retrieval foundation toward two com
 <img src="docs/Dynamic_Knowledge_Flow.svg" alt=" Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;">
 
 
-**The objective is not simply to give agents more information. It is to give them relevant knowledge, at the right time, with evidence they can use.**
+***The objective is not simply to give agents more information. It is to equip them with relevant, evolving knowledge that improves how they reason, decide and act.***
 
 <details>
 <summary><b>The local demonstration</b></summary>
