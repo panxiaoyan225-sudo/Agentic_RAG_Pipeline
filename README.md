@@ -2,9 +2,7 @@
 
 *From organizational knowledge to evidence-grounded agent execution.*
 
-A local, end-to-end agentic RAG pipeline. It plans retrieval, prioritizes knowledge sources, generates answers with a local model, and checks whether the available evidence supports its response.
-
-> How can autonomous agents use organizational knowledge while staying within defined evidence and access boundaries?
+> How can agents use organizational knowledge while staying within defined evidence and access boundaries?
 
 
 
@@ -21,7 +19,7 @@ The agent follows a knowledge priority cascade:
 2. **Live external knowledge** — current information retrieved from external sources, only with approval.
 3. **Pretrained model knowledge** — general knowledge used as a fallback, not as a verified source for current organizational facts.
 
-When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.
+**When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.**
 
 ## What the agent does
 
@@ -31,7 +29,7 @@ When available evidence cannot support a conclusion, the agent should stop and a
 - **Checks evidence.** Performs a lightweight support check and flags answers that may need refinement.
 - **Traces sources.** Retains source-file and chunk metadata so retrieved information can be inspected.
 
-## Grounding autonomous agents in dynamic knowledge
+## From Static Retrieval to Dynamic Memory: Grounding agents in dynamic knowledge
 
 RAG does not just help AI answer questions. It helps agents reason, decide, and act.
 
