@@ -10,7 +10,6 @@ A local, end-to-end agentic RAG pipeline. It plans retrieval, prioritizes knowle
 
 **The agent decides how to retrieve. It does not decide which sources it may use.**
 
-[**Governed Knowledge Architecture**](https://xiaoyanpan.com/#enterprise-ai-deployment) · [**Why external search requires approval**](https://xiaoyanpan.com/Web_Search_Only_With_Approval.html)
 
 ## Knowledge priority: trusted context first
 
