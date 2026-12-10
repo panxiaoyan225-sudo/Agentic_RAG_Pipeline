@@ -1,58 +1,97 @@
 # Agentic RAG
 
-*From organizational knowledge to evidence-grounded answers.*
+*From organizational knowledge to evidence-grounded agent execution.*
 
-A local, end-to-end agentic RAG pipeline. It plans its retrieval, ranks its knowledge sources, answers with a local model, and checks whether the evidence supports the answer.
+A local, end-to-end agentic RAG pipeline. It plans retrieval, prioritizes knowledge sources, generates answers with a local model, and checks whether the available evidence supports its response.
 
-> How can an AI agent use organizational knowledge while staying within defined evidence and access boundaries?
+> How can autonomous agents use organizational knowledge while staying within defined evidence and access boundaries?
 
-<img src="docs/RAG_diagram.png" alt="Agentic RAG architecture and governance diagram" style="max-width:100%;height:auto;">
+
 
 **The agent decides how to retrieve. It does not decide which sources it may use.**
 
 [**Governed Knowledge Architecture**](https://xiaoyanpan.com/#enterprise-ai-deployment) · [**Why external search requires approval**](https://xiaoyanpan.com/Web_Search_Only_With_Approval.html)
 
-<!-- Add one real example here: a question, the answer, and its support status (a screenshot or a few lines). -->
+## Knowledge priority: trusted context first
 
-## Three kinds of knowledge, ranked by trust
+The agent follows a knowledge priority cascade:
 
 <img src="docs/RAG.svg" alt="Agentic RAG architecture and governance diagram" style="max-width:100%;height:auto;">
 
-1. **Internal organizational context** comes first. The embeddings live in ChromaDB.
-2. **Live external knowledge** comes second, and only with approval.
-3. **The model's own knowledge** comes last. It can support general reasoning, but it is not a verified source for current organizational facts.
+1. **Internal organizational context** — the organization's own documents and knowledge, indexed in ChromaDB.
+2. **Live external knowledge** — current information retrieved from external sources, only with approval.
+3. **Pretrained model knowledge** — general knowledge used as a fallback, not as a verified source for current organizational facts.
 
-## What it does
+When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.
 
-- **Plans retrieval.** It works through sub-queries instead of relying on one retrieval pass.
-- **Ranks sources.** Internal context first, external knowledge with approval, model knowledge as a fallback.
-- **Runs locally.** ChromaDB for retrieval, a local Ollama endpoint for generation.
-- **Checks the evidence.** It compares the retrieved passages with the answer, flags weak support, and notes when the query may need refining.
-- **Traces sources.** Every passage keeps its source file and chunk metadata, so you can inspect where an answer came from.
+## What the agent does
 
-## What the support check does, and doesn't
+- **Plans retrieval.** Breaks a question into sub-queries rather than relying on a single retrieval pass.
+- **Prioritizes knowledge.** Uses internal context first, approved external sources second, and pretrained knowledge last.
+- **Works locally.** Uses ChromaDB for vector retrieval and Ollama for local language-model inference.
+- **Checks evidence.** Performs a lightweight support check and flags answers that may need refinement.
+- **Traces sources.** Retains source-file and chunk metadata so retrieved information can be inspected.
 
-`SimpleRAGAgent.self_correct()` compares the lexical overlap between the generated answer and the retrieved passages. It records flags such as `supported` and `needs_rephrase`.
+## Grounding autonomous agents in dynamic knowledge
 
-It is a **heuristic text-overlap check**. It is not a calibrated probability, not a factuality guarantee, and not proof that a statement is correct. Low overlap can mean the retrieved context doesn't support the answer, or that the query needs refining.
+RAG does not have to stop at answering questions. It can provide autonomous agents with relevant, evolving knowledge at execution time — allowing them to work with context beyond their original training.
 
-## The demonstration
+The broader architecture extends the current retrieval foundation toward two complementary capabilities:
 
-`RAG_pipeline_demo.py` runs the whole local workflow:
+- **Retrieve context:** bring relevant, current organizational knowledge into the agent's task.
+- **Retain experience:** selectively preserve validated, reusable knowledge from previous work.
+
+### Knowledge flow
+
+```mermaid
+flowchart LR
+    A["User Task"] --> B["LLM Core"]
+
+    subgraph K["Knowledge Layer"]
+        C["Retrieve Context<br/>Relevant, current knowledge"]
+        D["Retain Experience<br/>Validated, reusable memory"]
+    end
+
+    subgraph S["Knowledge & Memory Stores"]
+        E["Vector Search"]
+        F["Metadata & Sources"]
+    end
+
+    B <--> C
+    B --> D
+    C <--> E
+    D --> E
+    E <--> F
+    C --> G["Grounded Agent Response"]
+    B --> G
+```
+
+**The objective is not simply to give agents more information. It is to give them relevant knowledge, at the right time, with evidence they can use.**
+
+<details>
+<summary><b>The local demonstration</b></summary>
+
+`RAG_pipeline_demo.py` runs the end-to-end workflow:
 
 1. **Ingest** supported documents from the configured reports directory.
-2. **Chunk** them into overlapping text windows.
-3. **Embed and store** the chunks in a persistent ChromaDB collection.
-4. **Retrieve** relevant passages for a question.
-5. **Generate and evaluate** an answer with a local Ollama model and the text-overlap support check.
+2. **Chunk** documents into overlapping text segments.
+3. **Embed and store** the segments in a persistent ChromaDB collection.
+4. **Plan and retrieve** relevant passages for a question.
+5. **Assemble context** and generate a response with a local Ollama model.
+6. **Evaluate support** and flag responses that may need refinement.
 
-Default inference model: `llama3.1:latest`.<br>The deployed pipeline separates the indexing and retrieval stages and uses incremental ingestion.
+Default inference model: `llama3.1:latest`.
+The pipeline separates indexing from retrieval and uses incremental ingestion.
+</details>
 
-## Known limitations
-
-- Chunk IDs come from the filename and chunk index, and `collection.add` does not replace an existing vector. If a file is edited but produces the same chunk IDs, stale chunks remain until the collection is explicitly re-indexed or refreshed.
-- The support check is lexical overlap only (see above).
-- Fine-tuning is a complementary option and is not implemented here. This repository implements RAG.
+  
+<details>
+<summary><b>Current scope and limitations</b></summary>
+- The support check is a lightweight lexical-overlap heuristic, not a calibrated confidence score or a guarantee of factual correctness.
+- Existing chunk IDs are based on filename and chunk index. Editing a document without changing those IDs can leave stale vectors until the collection is explicitly refreshed or re-indexed.
+- CSV files are not currently included in the ingestion allowlist.
+- Fine-tuning is not implemented. This repository focuses on retrieval-augmented generation.
+</details>
 
 <details>
 <summary><b>Implementation details</b></summary>
