@@ -1,6 +1,6 @@
 # Agentic RAG
 
-*From organizational knowledge to evidence-grounded agent execution.*
+*Knowledge-grounded agents. Better-informed actions.*
 
 > How can agents use organizational knowledge while staying within defined evidence and access boundaries?
 
