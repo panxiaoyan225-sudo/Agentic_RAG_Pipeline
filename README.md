@@ -34,7 +34,7 @@ When available evidence cannot support a conclusion, the agent should stop and a
 
 ## Grounding autonomous agents in dynamic knowledge
 
-RAG does not have to stop at answering questions. It can provide autonomous agents with relevant, evolving knowledge at execution time — allowing them to work with context beyond their original training.
+RAG does not just help AI answer questions. It helps agents reason, decide, and act.
 
 The broader architecture extends the current retrieval foundation toward two complementary capabilities:
 
