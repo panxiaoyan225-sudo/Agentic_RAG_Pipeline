@@ -41,7 +41,7 @@ The broader architecture extends the current retrieval foundation toward two com
 - **Retrieve context:** bring relevant, current organizational knowledge into the agent's task.
 - **Retain experience:** selectively preserve validated, reusable knowledge from previous work.
 
-### Knowledge flow
+### Dynamic Knowledge Flow
 
 ```mermaid
 flowchart LR
