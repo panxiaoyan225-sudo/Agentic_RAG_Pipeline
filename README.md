@@ -42,29 +42,8 @@ The broader architecture extends the current retrieval foundation toward two com
 - **Retain experience:** selectively preserve validated, reusable knowledge from previous work.
 
 ### Dynamic Knowledge Flow
+<img src="docs/Dynamic_Knowledge_Flow.svg" alt=" Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;">
 
-```mermaid
-flowchart LR
-    A["User Task"] --> B["LLM Core"]
-
-    subgraph K["Knowledge Layer"]
-        C["Retrieve Context<br/>Relevant, current knowledge"]
-        D["Retain Experience<br/>Validated, reusable memory"]
-    end
-
-    subgraph S["Knowledge & Memory Stores"]
-        E["Vector Search"]
-        F["Metadata & Sources"]
-    end
-
-    B <--> C
-    B --> D
-    C <--> E
-    D --> E
-    E <--> F
-    C --> G["Grounded Agent Response"]
-    B --> G
-```
 
 **The objective is not simply to give agents more information. It is to give them relevant knowledge, at the right time, with evidence they can use.**
 
