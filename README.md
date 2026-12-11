@@ -2,8 +2,8 @@
 
 *Knowledge-grounded agents. Better-informed actions.*
 
-I built this local, end-to-end agentic RAG pipeline to answer a core governance question:
-> How can agents use organizational knowledge while staying within defined evidence and access boundaries?
+I built this local, end-to-end agentic RAG pipeline to answer a governance question:
+> How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action ?
 
 ## Knowledge priority: trusted context first
 
@@ -116,3 +116,7 @@ Create a local `.env` file beside the pipeline script. The file is excluded from
 
 > Technology enables retrieval.<br>Organization provides context.<br>Human determines how that knowledge should be used. 
 
+<<<<<<< HEAD
+> Technology enables retrieval.<br>Organization provides context.<br>Human determines how that knowledge should be used. 
+=======
+>>>>>>> 175ac4dee61c3f30f8e78b2ca23177847fc04549
