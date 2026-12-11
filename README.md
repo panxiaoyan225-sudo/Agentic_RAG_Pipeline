@@ -2,8 +2,8 @@
 
 *Knowledge-grounded agents. Better-informed actions.*
 
-I built this local, end-to-end agentic RAG pipeline to answer a core governance question:
-> How can agents use organizational knowledge while staying within defined evidence and access boundaries?
+I built this local, end-to-end agentic RAG pipeline to answer a governance question:
+> How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action ?
 
 ## Knowledge priority: trusted context first
 
@@ -114,6 +114,4 @@ Create a local `.env` file beside the pipeline script. The file is excluded from
 - [Agentic Data-to-Intelligence Engine](https://github.com/panxiaoyan225-sudo/AI-DataSuite): an agent-driven workflow that turns source data into decision-ready reports, with drift checks and human review.
 - [Reliable Human–AI Operating System](https://xiaoyanpan.com/Reliable_Human_AI_Operating_System_Arch.html): how responsibilities, knowledge boundaries, testing and human authority govern AI execution.
 
-> Technology enables retrieval.  
-> Organization provides context.  
-> Human determines how that knowledge should be used. 
+> Technology enables retrieval.<br>Organization provides context.<br>Human determines how that knowledge should be used. 

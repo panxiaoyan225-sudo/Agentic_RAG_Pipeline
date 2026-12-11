@@ -97,8 +97,7 @@
     </g>
   </g>
 
-  <!-- Connector 3 -->
-  <path d="M 815 120 L 840 120" class="arrow-line" marker-end="url(#arrow)"/>
+  <!-- Connector 3 removed per request -->
 
   <!-- CARD 4: Knowledge-Informed Action -->
   <g transform="translate(845, 55)">
