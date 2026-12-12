@@ -3,7 +3,7 @@
 *Knowledge-grounded agents. Better-informed actions.*
 
 I built this local, end-to-end agentic RAG pipeline to answer a governance question:
-> **How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action ?**
+> ***How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action ?***
 
 ## Knowledge priority: trusted context first
 
