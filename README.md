@@ -27,7 +27,7 @@ The agent follows a knowledge priority cascade:
 
 ## From Static Retrieval to Dynamic Memory: Grounding agents in dynamic knowledge
 
-RAG does not just help AI answer questions. It helps agents reason, decide, and act.
+RAG does not just help AI answer questions. It helps agents **reason, decide, and act**.
 
 The broader architecture extends the current retrieval foundation toward two complementary capabilities:
 
