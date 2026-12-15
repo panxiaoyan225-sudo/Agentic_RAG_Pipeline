@@ -5,7 +5,7 @@
 I built this local, end-to-end agentic RAG pipeline to answer a governance question:
 > ***How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action ?***
 
-## Knowledge priority: trusted context first
+## Answers grounded in the organization's verified knowledge
 
 The agent follows a knowledge priority cascade:
 
@@ -15,15 +15,19 @@ The agent follows a knowledge priority cascade:
 2. **Live external knowledge** — current information retrieved from external sources, only with approval.
 3. **Pretrained model knowledge** — general knowledge used as a fallback, not as a verified source for current organizational facts.
 
-***When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.***
 
-## What the agent does
+<details>
+<summary><b>What the agent does: Execution Flowchart -> </b></summary>
+<img src="docs/RAG_diagram_detailed.png" alt="AExecution Flowchart diagram" style="max-width:100%;height:auto;">
+</details>
 
 - **Plans retrieval.** Breaks a question into sub-queries rather than relying on a single retrieval pass.
 - **Prioritizes knowledge.** Uses internal context first, approved external sources second, and pretrained knowledge last.
 - **Works locally.** Uses ChromaDB for vector retrieval and Ollama for local language-model inference.
 - **Checks evidence.** Performs a lightweight support check and flags answers that may need refinement.
 - **Traces sources.** Retains source-file and chunk metadata so retrieved information can be inspected.
+
+***When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.***
 
 ## From Static Retrieval to Continuous Memory: Grounding agents in Experience
 
