@@ -1,4 +1,4 @@
-# Agentic RAG
+# Governed Knowledge Architecture
 
 *Knowledge-grounded agents. Better-informed actions.*
 
@@ -25,11 +25,11 @@ The agent follows a knowledge priority cascade:
 - **Checks evidence.** Performs a lightweight support check and flags answers that may need refinement.
 - **Traces sources.** Retains source-file and chunk metadata so retrieved information can be inspected.
 
-## From Static Retrieval to Dynamic Memory: Grounding agents in dynamic knowledge
+## From Static Retrieval to Continuous Memory: Grounding agents in Experience
 
-RAG does not just help AI answer questions. It helps agents **reason, decide, and act**.
+Agents don't just recall. They carry validated experience forward.
 
-The broader architecture extends the current retrieval foundation toward two complementary capabilities:
+The broader architecture extends the current retrieval foundation by shifting from passive recall to active, continuous learning:
 
 - **Retrieve context:** bring relevant, current organizational knowledge into the agent's task.
 - **Retain experience:** selectively preserve validated, reusable knowledge from previous work.
