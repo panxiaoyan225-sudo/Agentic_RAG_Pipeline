@@ -1,9 +1,9 @@
-# Governed Knowledge Architecture
+Governed Knowledge Architecture — Beyond RAG
 
 *Knowledge-grounded agents. Better-informed actions.*
 
 I built this local, end-to-end agentic RAG pipeline to answer a governance question:
-> ***How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action ?***
+> ***How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action?***
 
 ## Answers grounded in the organization's verified knowledge
 
@@ -15,11 +15,8 @@ The agent follows a knowledge priority cascade:
 2. **Live external knowledge** — current information retrieved from external sources, only with approval.
 3. **Pretrained model knowledge** — general knowledge used as a fallback, not as a verified source for current organizational facts.
 
-
-<details>
-<summary><b>What the agent does: Execution Flowchart -> </b></summary>
-<img src="docs/RAG_diagram_detailed.png" alt="AExecution Flowchart diagram" style="max-width:100%;height:auto;">
-</details>
+## What the agent does
+*View the full logic: [Execution Flowchart →](docs/RAG_diagram_detailed.png)*
 
 - **Plans retrieval.** Breaks a question into sub-queries rather than relying on a single retrieval pass.
 - **Prioritizes knowledge.** Uses internal context first, approved external sources second, and pretrained knowledge last.
@@ -38,7 +35,7 @@ The broader architecture extends the current retrieval foundation by shifting fr
 - **Retrieve context:** bring relevant, current organizational knowledge into the agent's task.
 - **Retain experience:** selectively preserve validated, reusable knowledge from previous work.
 
-### Dynamic Knowledge Flow
+### Continous Memory & learning Loop
 <img src="docs/Dynamic_Knowledge_Flow.svg" alt="Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;">
 
 
@@ -118,4 +115,4 @@ Create a local `.env` file beside the pipeline script. The file is excluded from
 - [Agentic Data-to-Intelligence Engine](https://github.com/panxiaoyan225-sudo/AI-DataSuite): an agent-driven workflow that turns source data into decision-ready reports, with drift checks and human review.
 - [Reliable Human–AI Operating System](https://xiaoyanpan.com/Reliable_Human_AI_Operating_System_Arch.html): how responsibilities, knowledge boundaries, testing and human authority govern AI execution.
 
-> Technology enables retrieval.<br>Organization provides context.<br>Human determines how that knowledge should be used. 
+***Technology retrieves knowledge. Humans govern what to trust.***
