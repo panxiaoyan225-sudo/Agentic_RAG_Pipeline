@@ -22,9 +22,9 @@
   <rect width="1160" height="210" class="bg"/>
 
   <!-- Top Spanning Arc -->
-  <path d="M 180 65 Q 180 12 580 12 Q 980 12 980 65" class="arrow-line" marker-end="url(#arrow)" />
+  <path d="M 180 65 Q 180 12 580 12 Q 980 12 845 65" class="arrow-line" marker-end="url(#arrow)" />
   <rect x="475" y="2" width="210" height="22" rx="11" ry="11" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1"/>
-  <text x="580" y="15" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="#0284c7">Execution with live context</text>
+  <text x="580" y="15" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" fill="#0284c7">Continuous Memory and Learning Loop</text>
 
   <!-- CARD 1: Agent Runtime -->
   <g transform="translate(40, 55)">
