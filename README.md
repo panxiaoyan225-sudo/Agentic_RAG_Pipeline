@@ -1,4 +1,4 @@
-Governed Knowledge Architecture — Beyond RAG
+# Governed Knowledge Architecture — Beyond RAG
 
 *Knowledge-grounded agents. Better-informed actions.*
 
