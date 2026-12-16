@@ -1,5 +1,4 @@
 # Governed Knowledge Architecture — Beyond RAG
-I built this to answer a governance question:
 > *How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action?*
 
 ***Know what the organization knows, and remember what has been learned.***
