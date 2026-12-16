@@ -1,8 +1,10 @@
 # Governed Knowledge Architecture — Beyond RAG
 
-*Knowledge-grounded agents. Better-informed actions.*
+***A dual-store knowledge foundation: a verified RAG store (ChromaDB) and a dynamic experience store (Hindsight).***
 
-I built this local, end-to-end agentic RAG pipeline to answer a governance question:
+Each question searches both stores. The verified store decides what is true; the experience store guides how the agent works.
+
+I built this to answer a governance question:
 > ***How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action?***
 
 ## Answers grounded in the organization's verified knowledge
@@ -35,7 +37,7 @@ The broader architecture extends the current retrieval foundation by shifting fr
 - **Retrieve context:** bring relevant, current organizational knowledge into the agent's task.
 - **Retain experience:** selectively preserve validated, reusable knowledge from previous work.
 
-### Continous Memory & learning Loop
+### Continuous Memory and learning Loop
 <img src="docs/Dynamic_Knowledge_Flow.svg" alt="Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;">
 
 
