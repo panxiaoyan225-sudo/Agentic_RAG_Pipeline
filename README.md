@@ -1,6 +1,6 @@
 # Governed Knowledge Architecture — Beyond RAG
 
-***Agents that know what the organization knows, and remember what they've learned.***
+***Know what the organization knows, and remember what has been learned.***
 
 Two stores sit behind every agent:
 - **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily at 09:00 through incremental ingestion.
@@ -32,7 +32,7 @@ The agent follows a knowledge priority cascade:
 
 ***When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.***
 
-## From Static Retrieval to Continuous Memory: Grounding agents in Experience
+## From Static Retrieval to Continuous Memory: Grounding agents in Continuous Knowledge & Experience
 
 Agents don't just recall. They carry validated experience forward.
 
