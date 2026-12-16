@@ -1,4 +1,6 @@
 # Governed Knowledge Architecture — Beyond RAG
+I built this to answer a governance question:
+> *How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action?*
 
 ***Know what the organization knows, and remember what has been learned.***
 
@@ -8,8 +10,7 @@ Two stores sit behind every agent:
 
 Every question searches both at the same time.
 
-I built this to answer a governance question:
-> ***How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action?***
+
 
 ## Answers grounded in the organization's verified knowledge
 
