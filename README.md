@@ -1,8 +1,12 @@
 # Governed Knowledge Architecture — Beyond RAG
 
-***A dual-store knowledge foundation: a verified RAG store (ChromaDB) and a dynamic experience store (Hindsight).***
+***Agents that know what the organization knows, and remember what they've learned.***
 
-Each question searches both stores. The verified store decides what is true; the experience store guides how the agent works.
+Two stores sit behind every agent:
+- **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily at 09:00 through incremental ingestion.
+- **Experience** (Hindsight): what each agent has learned from earlier work, kept in its own bank.
+
+Every question searches both at the same time.
 
 I built this to answer a governance question:
 > ***How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action?***
@@ -32,13 +36,17 @@ The agent follows a knowledge priority cascade:
 
 Agents don't just recall. They carry validated experience forward.
 
-The broader architecture extends the current retrieval foundation by shifting from passive recall to active, continuous learning:
+Current architecture extends the retrieval foundation by shifting from passive recall to active, continuous learning:
 
 - **Retrieve context:** bring relevant, current organizational knowledge into the agent's task.
 - **Retain experience:** selectively preserve validated, reusable knowledge from previous work.
 
 ### Continuous Memory and learning Loop
-<img src="docs/Dynamic_Knowledge_Flow.svg" alt="Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;">
+
+<p align="center">
+ <img src="docs/Dynamic_Knowledge_Flow.svg" alt="Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;"><br>
+  <sub><b>Cross-store retrieval</b>: hybrid_search runs Hindsight recall and ChromaDB similarity search in parallel.</sub>
+</p>
 
 
 ***The objective is not simply to give agents more information. It is to equip them with relevant, evolving knowledge that improves how they reason, decide, and act.***
