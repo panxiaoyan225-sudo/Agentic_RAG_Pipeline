@@ -3,7 +3,7 @@
 
 ***Know what the organization knows, and remember what has been learned.***
 
-Two stores sit behind every agent:
+I built this local, end-to-end system around two stores that sit behind every agent:
 - **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily at 09:00 through incremental ingestion.
 - **Experience** (Hindsight): what each agent has learned from earlier work, kept in its own bank.
 
@@ -36,12 +36,12 @@ The agent follows a knowledge priority cascade:
 
 Agents don't just recall. They carry validated experience forward.
 
-Current architecture extends the retrieval foundation by shifting from passive recall to active, continuous learning:
+The current architecture extends the retrieval foundation by shifting from passive recall to active, continuous learning:
 
 - **Retrieve context:** bring relevant, current organizational knowledge into the agent's task.
 - **Retain experience:** selectively preserve validated, reusable knowledge from previous work.
 
-### Continuous Memory and learning Loop
+### Continuous Memory and Learning Loop
 
 <p align="center">
  <img src="docs/Dynamic_Knowledge_Flow.svg" alt="Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;"><br>
