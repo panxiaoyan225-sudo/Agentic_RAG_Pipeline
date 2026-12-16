@@ -32,7 +32,7 @@ The agent follows a knowledge priority cascade:
 
 ***When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.***
 
-## From Static Retrieval to Continuous Memory: Grounding agents in Continuous Knowledge & Experience
+## From Static Retrieval to Continuous Knowledge & Experience
 
 Agents don't just recall. They carry validated experience forward.
 
