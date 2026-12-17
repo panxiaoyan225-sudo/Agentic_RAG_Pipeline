@@ -3,7 +3,7 @@
 
 ***Know what the organization knows, and remember what has been learned.***
 
-I built this local, end-to-end system around two stores that sit behind every agent:
+I built this agent system around two stores that sit behind every agent:
 - **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily at 05:00 through incremental ingestion.
 - **Experience** (Hindsight): what each agent has learned from earlier work, kept in its own bank.
 
