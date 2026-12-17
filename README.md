@@ -4,7 +4,7 @@
 ***Know what the organization knows, and remember what has been learned.***
 
 I built this agent system around two stores that sit behind every agent:
-- **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily at 05:00 through incremental ingestion.
+- **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily through incremental ingestion.
 - **Experience** (Hindsight/pgvector): what each agent has learned from earlier work, kept in its own bank.
 
 Whenever an agent starts a task, it searches both stores at the same time.
