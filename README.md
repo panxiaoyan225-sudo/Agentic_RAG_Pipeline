@@ -10,7 +10,6 @@ I built this agent system around two stores that sit behind every agent:
 Whenever an agent starts a task, it searches both stores at the same time.
 
 
-
 ## Work grounded in the organization's verified knowledge.
 
 The agent follows a knowledge priority cascade:
