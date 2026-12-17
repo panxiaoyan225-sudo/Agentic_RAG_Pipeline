@@ -36,10 +36,10 @@ The agent follows a knowledge priority cascade:
 
 Agents don't just recall. They carry validated experience forward.
 
-The current architecture extends the retrieval foundation by shifting from passive recall to active, continuous learning:
+The architecture pairs a shared verified knowledge store (ChromaDB) with isolated per-agent experience banks (Hindsight / pgvector):
 
-- **Retrieve context:** bring relevant, current organizational knowledge into the agent's task.
-- **Retain experience:** selectively preserve validated, reusable knowledge from previous work.
+- **Parallel retrieval:** queries verified organizational docs and the agent's own operational experience simultaneously at the start of every task.
+- **Retain & reflect:** persists validated learnings back into the agent's memory bank so future runs build on prior work.
 
 ### Continuous Memory and Learning Loop
 
