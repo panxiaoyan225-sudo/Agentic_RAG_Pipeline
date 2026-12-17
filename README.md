@@ -4,14 +4,14 @@
 ***Know what the organization knows, and remember what has been learned.***
 
 I built this local, end-to-end system around two stores that sit behind every agent:
-- **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily at 09:00 through incremental ingestion.
+- **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily at 05:00 through incremental ingestion.
 - **Experience** (Hindsight): what each agent has learned from earlier work, kept in its own bank.
 
-Every question searches both at the same time.
+Whenever an agent starts a task, it searches both stores at the same time.
 
 
 
-## Answers grounded in the organization's verified knowledge
+## Work grounded in the organization's verified knowledge.
 
 The agent follows a knowledge priority cascade:
 
@@ -24,7 +24,7 @@ The agent follows a knowledge priority cascade:
 ## What the agent does
 *View the full logic: [Execution Flowchart →](docs/RAG_diagram_detailed.png)*
 
-- **Plans retrieval.** Breaks a question into sub-queries rather than relying on a single retrieval pass.
+- **Plans retrieval.** Breaks a task into sub-queries rather than relying on a single retrieval pass.
 - **Prioritizes knowledge.** Uses internal context first, approved external sources second, and pretrained knowledge last.
 - **Works locally.** Uses ChromaDB for vector retrieval and Ollama for local language-model inference.
 - **Checks evidence.** Performs a lightweight support check and flags answers that may need refinement.
@@ -45,12 +45,22 @@ The current architecture extends the retrieval foundation by shifting from passi
 
 <p align="center">
  <img src="docs/Dynamic_Knowledge_Flow.svg" alt="Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;"><br>
-  <sub><b>Cross-store retrieval</b>: hybrid_search runs Hindsight recall and ChromaDB similarity search in parallel.</sub>
+  <sub><b>Cross-store retrieval</b>: <b>hybrid_search</b> runs Hindsight recall and ChromaDB similarity search in parallel.</sub>
 </p>
 
 
 ***The objective is not simply to give agents more information. It is to equip them with relevant, evolving knowledge that improves how they reason, decide, and act.***
 
+
+## Part of a larger body of work
+
+- [Agentic Data-to-Intelligence Engine](https://github.com/panxiaoyan225-sudo/AI-DataSuite): an agent-driven workflow that turns source data into decision-ready reports, with drift checks and human review.
+- [Reliable Human–AI Operating System](https://xiaoyanpan.com/Reliable_Human_AI_Operating_System_Arch.html): how responsibilities, knowledge boundaries, testing and human authority govern AI execution.
+
+
+>***Technology retrieves knowledge. Humans govern what to trust.***
+
+  <br>
 <details>
 <summary><b>The local demonstration</b></summary>
 
@@ -70,6 +80,7 @@ The pipeline separates indexing from retrieval and uses incremental ingestion.
   
 <details>
 <summary><b>Current scope and limitations</b></summary>
+ 
 - The support check is a lightweight lexical-overlap heuristic, not a calibrated confidence score or a guarantee of factual correctness.
 - Existing chunk IDs are based on filename and chunk index. Editing a document without changing those IDs can leave stale vectors until the collection is explicitly refreshed or re-indexed.
 - CSV files are not currently included in the ingestion allowlist.
@@ -119,10 +130,3 @@ Create a local `.env` file beside the pipeline script. The file is excluded from
 | Fine-tuning | Model weights and learned behaviour | Adapting style, terminology, or task behaviour |
 
 </details>
-
-## Part of a larger body of work
-
-- [Agentic Data-to-Intelligence Engine](https://github.com/panxiaoyan225-sudo/AI-DataSuite): an agent-driven workflow that turns source data into decision-ready reports, with drift checks and human review.
-- [Reliable Human–AI Operating System](https://xiaoyanpan.com/Reliable_Human_AI_Operating_System_Arch.html): how responsibilities, knowledge boundaries, testing and human authority govern AI execution.
-
-***Technology retrieves knowledge. Humans govern what to trust.***
