@@ -60,7 +60,7 @@ The current architecture extends the retrieval foundation by shifting from passi
 
 >***Technology retrieves knowledge. Humans govern what to trust.***
 
-  <br>
+
 <details>
 <summary><b>The local demonstration</b></summary>
 
