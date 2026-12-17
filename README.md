@@ -30,8 +30,6 @@ The agent follows a knowledge priority cascade:
 - **Checks evidence.** Performs a lightweight support check and flags answers that may need refinement.
 - **Traces sources.** Retains source-file and chunk metadata so retrieved information can be inspected.
 
-***When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.***
-
 ## From Static Retrieval to Continuous Knowledge & Experience
 
 Agents don't just recall. They carry validated experience forward.
