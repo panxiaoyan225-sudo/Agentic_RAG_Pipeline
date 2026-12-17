@@ -35,7 +35,7 @@ Agents don't just recall. They carry validated experience forward.
 
 The architecture pairs a shared verified knowledge store (ChromaDB) with isolated experience banks (Hindsight/pgvector):
 
-- **Parallel retrieval:** queries verified organizational docs and the agent's own operational experience simultaneously at the start of every task.
+- **Parallel retrieval:** queries verified organizational docs and the agent's experience simultaneously at the start of every task.
 - **Retain & reflect:** persists validated learnings back into the agent's memory bank so future runs build on prior work.
 
 ### Continuous Memory and Learning Loop
