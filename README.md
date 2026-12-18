@@ -1,7 +1,5 @@
-# Governed Knowledge Architecture — Beyond RAG
-> *How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action?*
-
-**Know what the organization knows, and remember what has been learned.**
+## Beyond RAG 
+**Shifting agents from Q&A responders into experiential partners that reason, decide, and act.**
 
 I built this agent system around two stores that sit behind every agent:
 - **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily through incremental ingestion.
@@ -46,7 +44,7 @@ Agents don't just recall. They carry validated experience forward. Each agent ke
 - [Reliable Human–AI Operating System](https://xiaoyanpan.com/Reliable_Human_AI_Operating_System_Arch.html): how responsibilities, knowledge boundaries, testing and human authority govern AI execution.
 
 
->***Technology retrieves knowledge. Humans govern what to trust.***
+>*Know what the organization knows, and remember what has been learned.<br>Technology retrieves knowledge. Humans govern what to trust.*
 
 
 <details>
