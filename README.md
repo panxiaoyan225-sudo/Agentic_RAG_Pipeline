@@ -30,7 +30,7 @@ The agent plans its retrieval as sub-queries, checks whether the evidence suppor
 Agents don't just recall. They carry validated experience forward. Each agent keeps its own experience bank (Hindsight/pgvector).
 
 - **Parallel retrieval:** searches the verified knowledge store and its experience bank simultaneously at the start of every task.<br>
-- **Retain & reflect:** persists validated learnings back into the agent's memory bank so the next runs builds on the last. Experience guides how the agent works.
+- **Retain & reflect:** persists validated learnings back into the agent's memory bank so the next run builds on the last. Experience guides how the agent works.
 
 <p align="center">
  <img src="docs/Dynamic_Knowledge_Flow.svg" alt="Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;"><br>
