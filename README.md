@@ -1,7 +1,7 @@
 # Governed Knowledge Architecture — Beyond RAG
 > *How do responsibilities, defined boundaries, and human authority turn knowledge into trusted action?*
 
-***Know what the organization knows, and remember what has been learned.***
+**Know what the organization knows, and remember what has been learned.**
 
 I built this agent system around two stores that sit behind every agent:
 - **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily through incremental ingestion.
@@ -9,42 +9,34 @@ I built this agent system around two stores that sit behind every agent:
 
 Whenever an agent starts a task, it searches both stores at the same time.
 
+It started as a RAG pipeline that answers questions. It now equips agents with knowledge for their tasks.
 
-## Work grounded in the organization's verified knowledge.
+## Verified knowledge comes first
 
-The agent follows a knowledge priority cascade:
+Facts come from verified sources, in a fixed priority:
 
-<img src="docs/RAG.svg" alt="Agentic RAG architecture and governance diagram" style="max-width:100%;height:auto;">
+<img src="docs/RAG.svg" alt="Knowledge priority cascade" style="max-width:100%;height:auto;">
 
 1. **Internal organizational context** — the organization's own documents and knowledge, indexed in ChromaDB.
 2. **Live external knowledge** — current information retrieved from external sources, only with approval.
 3. **Pretrained model knowledge** — general knowledge used as a fallback, not as a verified source for current organizational facts.
 
-## What the agent does
-*View the full logic: [Execution Flowchart →](docs/RAG_diagram_detailed.png)*
+The agent plans its retrieval as sub-queries, checks whether the evidence supports its work, and keeps source-file and chunk metadata so every result can be inspected. *[Execution flowchart →](docs/RAG_diagram_detailed.png)*
 
-- **Plans retrieval.** Breaks a task into sub-queries rather than relying on a single retrieval pass.
-- **Prioritizes knowledge.** Uses internal context first, approved external sources second, and pretrained knowledge last.
-- **Works locally.** Uses ChromaDB for vector retrieval and Ollama for local language-model inference.
-- **Checks evidence.** Performs a lightweight support check and flags answers that may need refinement.
-- **Traces sources.** Retains source-file and chunk metadata so retrieved information can be inspected.
+***When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.***
 
 ## From Static Retrieval to Continuous Knowledge & Experience
 
 Agents don't just recall. They carry validated experience forward.
 
-The architecture pairs a shared verified knowledge store (ChromaDB) with isolated experience banks (Hindsight/pgvector):
+Each agent keeps its own experience bank (Hindsight/pgvector). At the start of every task it searches that bank and the verified store in parallel. When the task ends, it retains what it learned, so the next run builds on the last. Experience guides how the agent works. It doesn't override verified facts.
 
 - **Parallel retrieval:** queries verified organizational docs and the agent's experience simultaneously at the start of every task.
 - **Retain & reflect:** persists validated learnings back into the agent's memory bank so future runs build on prior work.
-
-### Continuous Memory and Learning Loop
-
 <p align="center">
  <img src="docs/Dynamic_Knowledge_Flow.svg" alt="Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;"><br>
-  <sub><b>Cross-store retrieval</b>: <b>hybrid_search</b> runs Hindsight recall and ChromaDB similarity search in parallel.</sub>
+  <sub><b>Cross-store retrieval</b>: <code>hybrid_search</code> runs Hindsight recall and ChromaDB similarity search in parallel.</sub>
 </p>
-
 
 ***The objective is not simply to give agents more information. It is to equip them with relevant, evolving knowledge that improves how they reason, decide, and act.***
 
@@ -59,7 +51,7 @@ The architecture pairs a shared verified knowledge store (ChromaDB) with isolate
 
 
 <details>
-<summary><b>The local demonstration</b></summary>
+<summary><b>The local demonstration: the Q&A foundation</b></summary>
 
 `RAG_pipeline_demo.py` runs the end-to-end workflow:
 
