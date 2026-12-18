@@ -44,7 +44,7 @@ Agents don't just recall. They carry validated experience forward. Each agent ke
 - [Reliable Human–AI Operating System](https://xiaoyanpan.com/Reliable_Human_AI_Operating_System_Arch.html): how responsibilities, knowledge boundaries, testing and human authority govern AI execution.
 
 
->*Know what the organization knows, and remember what has been learned.<br>Technology retrieves knowledge. Humans govern what to trust.*
+>*Know what the organization knows, and remember what has been learned.<br>Each run builds on the last. Experience guides how the agent works..*
 
 
 <details>
