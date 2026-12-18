@@ -14,20 +14,20 @@
 
   <rect width="100%" height="100%" fill="#ffffff" rx="10"/>
 
-  <!-- User Question -->
+  <!-- Task -->
   <g transform="translate(30, 35)">
     <rect width="160" height="90" class="card"/>
     <rect width="160" height="4" class="card-accent"/>
-    <text x="80" y="45" class="title">User Question</text>
+    <text x="80" y="45" class="title">Task</text>
   </g>
 
   <path d="M 195 80 L 225 80" class="arrow"/>
 
-  <!-- 1. Internal Context -->
+  <!-- Internal Context -->
   <g transform="translate(230, 35)">
     <rect width="175" height="90" class="card"/>
     <rect width="175" height="4" class="card-accent"/>
-    <text x="87.5" y="35" class="title">1. Internal</text>
+    <text x="87.5" y="35" class="title">Internal</text>
     <text x="87.5" y="55" class="title">organizational context</text>
   </g>
 
@@ -39,9 +39,9 @@
   <g transform="translate(465, 10)">
     <rect width="185" height="80" class="card"/>
     <rect width="185" height="4" class="card-accent"/>
-    <text x="92.5" y="25" class="title">2. Live external</text>
+    <text x="92.5" y="25" class="title">Live external</text>
     <text x="92.5" y="45" class="title">knowledge</text>
-    <text x="92.5" y="62" class="desc">(only with approval)</text>
+    <text x="92.5" y="62" class="desc"></text>
   </g>
 
   <path d="M 650 50 C 670 50, 675 65, 695 65" class="arrow"/>
@@ -60,7 +60,7 @@
   <g transform="translate(905, 35)">
     <rect width="175" height="90" class="card"/>
     <rect width="175" height="4" class="card-accent"/>
-    <text x="87.5" y="45" class="title">3. Pretrained Knowledge</text>
+    <text x="87.5" y="45" class="title">Pretrained Knowledge</text>
   </g>
 
   <path d="M 1080 80 L 1110 80" class="arrow"/>
