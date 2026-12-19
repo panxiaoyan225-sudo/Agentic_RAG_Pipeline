@@ -1,5 +1,5 @@
 # Governed Knowledge: Beyond RAG
-**Shifting agents from task executors into experiential partners that reason, decide, and act.**
+**Shifting agents from task executors into self-improving partners that reason, decide, and act.**
 
 I built this agent system around two stores that sit behind every agent:
 - **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily through incremental ingestion.
