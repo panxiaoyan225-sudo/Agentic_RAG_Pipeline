@@ -35,7 +35,7 @@ Agents don't just recall. They carry validated experience forward. Each agent ke
   <sub><b>Cross-store retrieval</b>: <code>hybrid_search</code> runs Hindsight recall and ChromaDB similarity search in parallel.</sub>
 </p>
 
-***The objective is not simply to give agents more information. It is to equip them with relevant, evolving knowledge that improves how they reason, decide, and act.***
+**The objective is not simply to give agents more information. It is to equip them with relevant, evolving knowledge that improves how they reason, decide, and act.**
 
 
 ## Part of a larger body of work
