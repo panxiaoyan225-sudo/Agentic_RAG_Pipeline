@@ -42,7 +42,7 @@ Everything above runs locally, on open tools, with my own agents. What it takes 
 - **Connected systems.** Ticketing, CRM, and transactional databases through function calling, under the same permissions.
 - **Reviewed memory.** A check on what agents retain, so experience doesn't turn into unchecked memory.
 - **Approval on high-risk actions.** A person signs off before an agent changes records.
-- **Audit and drift monitoring.** Logs of tool calls and memory writes, watched for drift the way my **Data-to-Intelligence Engine** monitors its pipeline.
+- **Audit and drift monitoring.** Logs of tool calls and memory writes, watched for drift the way my `Data-to-Intelligence Engine` monitors its pipeline.
 
 
 ## Part of a larger body of work
