@@ -45,7 +45,7 @@ Everything above runs locally, on open tools, with my own agents. What it takes 
 - **Audit and drift monitoring.** Logs of tool calls and memory writes, watched for drift the way the Data-to-Intelligence Engine monitors its pipeline.
 
 >*Know what the organization knows, and remember what has been learned.<br>Each run builds on the last. Experience guides how the agent works. Humans govern what to trust.*
->
+
 ## Part of a larger body of work
 
 - [Agentic Data-to-Intelligence Engine](https://github.com/panxiaoyan225-sudo/AI-DataSuite): agent-driven workflow that turns source data into decision-ready intelligence, with drift checks and human review.
