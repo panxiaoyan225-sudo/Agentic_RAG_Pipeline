@@ -7,7 +7,6 @@ I built this agent system around two stores that sit behind every agent:
 
 Whenever an agent starts a task, it searches both stores at the same time.
 
-It started as a RAG pipeline that answers questions. It now equips agents with knowledge for their tasks.
 
 ## Verified knowledge comes first
 
@@ -16,7 +15,7 @@ Facts come from verified sources, in a fixed priority:  **Organizational knowled
 <img src="docs/RAG.svg" alt="Knowledge priority cascade" style="max-width:100%;height:auto;"><br>
 The agent plans its retrieval as sub-queries, checks whether the evidence supports its work, and keeps source-file and chunk metadata so every result can be inspected. *[Execution flowchart →](docs/RAG_diagram_detailed.png)*
 
-***When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.***
+**It started as a RAG pipeline that answers questions. It now equips agents with knowledge for their tasks.**
 
 ## From Static Retrieval to Continuous Knowledge & Experience
 
