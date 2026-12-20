@@ -11,14 +11,9 @@ It started as a RAG pipeline that answers questions. It now equips agents with k
 
 ## Verified knowledge comes first
 
-Facts come from verified sources, in a fixed priority:
+Facts come from verified sources, in a fixed priority:  **Organizational knowledge**  -  **Live knowledge** -  **Pretrained knowledge**
 
-<img src="docs/RAG.svg" alt="Knowledge priority cascade" style="max-width:100%;height:auto;">
-
-1. **Internal organizational context** — the organization's own documents and knowledge, indexed in ChromaDB.
-2. **Live external knowledge** — current information retrieved from external sources, only with approval.
-3. **Pretrained model knowledge** — general knowledge used as a fallback, not as a verified source for current organizational facts.
-
+<img src="docs/RAG.svg" alt="Knowledge priority cascade" style="max-width:100%;height:auto;"><br>
 The agent plans its retrieval as sub-queries, checks whether the evidence supports its work, and keeps source-file and chunk metadata so every result can be inspected. *[Execution flowchart →](docs/RAG_diagram_detailed.png)*
 
 ***When available evidence cannot support a conclusion, the agent should stop and ask rather than invent an answer.***
@@ -28,23 +23,37 @@ The agent plans its retrieval as sub-queries, checks whether the evidence suppor
 Agents don't just recall. They carry validated experience forward. Each agent keeps its own experience bank (Hindsight/pgvector).
 
 - **Parallel retrieval:** searches the verified knowledge store and its experience bank simultaneously at the start of every task.<br>
-- **Retain & reflect:** persists validated learnings back into the agent's memory bank so the next run builds on the last. Experience guides how the agent works.
+- **Retain & reflect:** persists validated learnings back into the agent's experience bank so the next run builds on the last. Experience guides how the agent works.
 
 <p align="center">
  <img src="docs/Dynamic_Knowledge_Flow.svg" alt="Dynamic Knowledge Flow diagram" style="max-width:100%;height:auto;"><br>
-  <sub><b>Cross-store retrieval</b>: <code>hybrid_search</code> runs Hindsight recall and ChromaDB similarity search in parallel.</sub>
+  <sub><b>Cross-store retrieval</b>: <code> <b>hybrid_search</b></code> runs Hindsight recall and ChromaDB similarity search in parallel.</sub>
 </p>
 
 **The objective is not simply to give agents more information. It is to equip them with relevant, evolving knowledge & experience that improves how they reason, decide, and act.**
 
+## A difference I've seen
 
+**Before:** what an agent did without an experience bank (repeated a mistake, lost context between sessions).<br>**After:** what it did once it could recall earlier work.
+
+## From my local environment to an enterprise one
+
+Everything above runs locally, on open tools, with my own agents. What it takes to move from a local setup to an enterprise environment:
+- **Permissions at retrieval.** Each agent sees only the documents that the person it works for is allowed to see.
+- **Connected systems.** Ticketing, CRM, and transactional databases through function calling, under the same permissions.
+- **Reviewed memory.** A check on what agents retain, so experience doesn't turn into unchecked memory.
+- **Approval on high-risk actions.** A person signs off before an agent changes records.
+- **Audit and drift monitoring.** Logs of tool calls and memory writes, watched for drift the way the Data-to-Intelligence Engine monitors its pipeline.
+
+>*Know what the organization knows, and remember what has been learned.<br>Each run builds on the last. Experience guides how the agent works. Humans govern what to trust.*
+>
 ## Part of a larger body of work
 
 - [Agentic Data-to-Intelligence Engine](https://github.com/panxiaoyan225-sudo/AI-DataSuite): an agent-driven workflow that turns source data into decision-ready intelligence, with drift checks and human review.
 - [Reliable Human–AI Operating System](https://xiaoyanpan.com/Reliable_Human_AI_Operating_System_Arch.html): how responsibilities, knowledge boundaries, testing and human authority govern AI execution.
 
 
->*Know what the organization knows, and remember what has been learned.<br>Each run builds on the last. Experience guides how the agent works. Humans govern what to trust.*
+
 
 
 <details>
