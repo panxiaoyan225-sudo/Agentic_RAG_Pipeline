@@ -20,7 +20,7 @@ The agent plans its retrieval as sub-queries, checks whether the evidence suppor
 
 ## From Static Retrieval to Continuous Knowledge & Experience
 
-Agents don't just recall. They carry validated experience forward. Each agent keeps its own experience bank (Hindsight/pgvector).
+Agents don't just recall. They carry what they've learned forward. Each agent keeps its own experience bank (Hindsight/pgvector).
 
 - **Parallel retrieval:** searches the verified knowledge store and its experience bank simultaneously at the start of every task.<br>
 - **Retain & reflect:** persists validated learnings back into the agent's experience bank so the next run builds on the last. Experience guides how the agent works.
