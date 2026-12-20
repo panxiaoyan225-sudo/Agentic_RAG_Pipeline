@@ -42,16 +42,15 @@ Everything above runs locally, on open tools, with my own agents. What it takes 
 - **Connected systems.** Ticketing, CRM, and transactional databases through function calling, under the same permissions.
 - **Reviewed memory.** A check on what agents retain, so experience doesn't turn into unchecked memory.
 - **Approval on high-risk actions.** A person signs off before an agent changes records.
-- **Audit and drift monitoring.** Logs of tool calls and memory writes, watched for drift the way the Data-to-Intelligence Engine monitors its pipeline.
+- **Audit and drift monitoring.** Logs of tool calls and memory writes, watched for drift the way my **Data-to-Intelligence Engine** monitors its pipeline.
 
->*Know what the organization knows, and remember what has been learned.<br>Each run builds on the last. Experience guides how the agent works. Humans govern what to trust.*
 
 ## Part of a larger body of work
 
 - [Agentic Data-to-Intelligence Engine](https://github.com/panxiaoyan225-sudo/AI-DataSuite): agent-driven workflow that turns source data into decision-ready intelligence, with drift checks and human review.
 - [Reliable Human–AI Operating System](https://xiaoyanpan.com/Reliable_Human_AI_Operating_System_Arch.html): how responsibilities, knowledge boundaries, testing and human authority govern AI execution.
 
-
+> *Know what the organization knows, and remember what has been learned.<br>Each run builds on the last. Experience guides how the agent works. Humans govern what to trust.*
 
 
 

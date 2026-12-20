@@ -74,8 +74,8 @@
     <text x="120" y="27" text-anchor="middle" class="text-title">Dual-Store Foundation</text>
 
     <!-- Bullet points -->
-    <text x="20" y="58" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#1e293b">• Shared RAG</text>
-    <text x="20" y="76" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#1e293b">• Isolated Experience Banks</text>
+    <text x="20" y="58" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#1e293b">•Shared Knowledge</text>
+    <text x="20" y="76" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#1e293b">•Isolated Experience Banks</text>
 
     <!-- Icons representation (scaled down) -->
     <g transform="translate(75, 90) scale(0.55)">
