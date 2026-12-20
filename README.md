@@ -2,7 +2,7 @@
 **Shifting agents from task executors into self-improving partners that reason, decide, and act.**
 
 I built this agent system around two stores that sit behind every agent:
-- **Verified knowledge** (ChromaDB): the organization's documents, refreshed daily through incremental ingestion.
+- **Verified knowledge** (ChromaDB): the organization's documents and knowledge.
 - **Experience** (Hindsight/pgvector): what each agent has learned from earlier work, kept in its own bank.
 
 Whenever an agent starts a task, it searches both stores at the same time.
