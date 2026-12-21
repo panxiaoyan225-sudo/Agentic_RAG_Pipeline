@@ -33,7 +33,9 @@ Agents don't just recall. They carry what they've learned forward. Each agent ke
 
 ## A difference I've seen
 
-**Before:** what an agent did without an experience bank (repeated a mistake, lost context between sessions).<br>**After:** what it did once it could recall earlier work.  
+**Before:** The agent had no access to relevant experience from previous runs, risking repeated mistakes and lost context.
+
+**After:** The agent could retrieve verified organizational knowledge and relevant experience from previous runs, allowing both to inform its next execution.
 
 ## From my local environment to an enterprise one
 
