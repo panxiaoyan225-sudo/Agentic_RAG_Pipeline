@@ -10,11 +10,11 @@ Whenever an agent starts a task, it searches both stores at the same time.
 
 ## Verified knowledge comes first
 
-Facts come from verified sources, in a fixed priority:  **Organizational knowledge**  -  **Live knowledge** -  **Pretrained knowledge**
+Facts come from verified sources, in a fixed priority:  **Organizational knowledge**  →  **Live knowledge** → **Pretrained knowledge**
 
 <img src="docs/RAG.svg" alt="Knowledge priority cascade" style="max-width:100%;height:auto;"><br>
-The agent plans its retrieval as sub-queries, checks whether the evidence supports its work, and keeps source-file and chunk metadata so every result can be inspected. *[Execution flowchart →](docs/RAG_diagram_detailed.png)*
-
+The agent plans its retrieval as sub-queries, checks whether the evidence supports its work, and keeps source-file and chunk metadata so every result can be inspected. *[Execution flowchart →](docs/RAG_diagram_detailed.png)*  
+Local demonstration — My assistant answering questions grounded in my documented architecture: *[Xiaoyan's chatbot →](docs/chatbot.png)*  
 **It started as a RAG pipeline that answers questions. It now equips agents with knowledge for their tasks.**
 
 ## From Static Retrieval to Continuous Knowledge & Experience
@@ -33,7 +33,7 @@ Agents don't just recall. They carry what they've learned forward. Each agent ke
 
 ## A difference I've seen
 
-**Before:** what an agent did without an experience bank (repeated a mistake, lost context between sessions).<br>**After:** what it did once it could recall earlier work.
+**Before:** what an agent did without an experience bank (repeated a mistake, lost context between sessions).<br>**After:** what it did once it could recall earlier work.  
 
 ## From my local environment to an enterprise one
 
