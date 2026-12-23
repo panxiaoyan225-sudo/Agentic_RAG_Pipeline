@@ -1,7 +1,7 @@
 # Governed Knowledge: Beyond RAG
 **Shifting agents from task executors into self-improving partners that reason, decide, and act.**
 
-I built this Dual-Store Agentic System around two stores that sit behind every agent:
+I built this **Dual-Store Agentic System** around two stores that sit behind every agent:
 - **Verified knowledge** (ChromaDB): the organization's documents and knowledge.
 - **Experience** (Hindsight/pgvector): what each agent has learned from earlier work, kept in its own bank.
 
