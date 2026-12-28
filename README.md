@@ -1,7 +1,16 @@
 # Beyond RAG: The Dual-Store Agentic System
-**Shifting agents from task executors into self-improving partners that reason, decide, and act.**
 
-I built this **Dual-Store Agentic System** around two stores that sit behind every agent:
+**From task execution to knowledge- and experience-informed agents.**
+
+## Where this started
+
+RAG helps a language model answer more accurately by giving it verified knowledge.
+
+I asked myself: **What if an agent had that knowledge before starting a task?** So I gave my agents a store of verified knowledge.
+
+Then I asked: **What if an agent could also learn from its previous runs?** So each agent got its own experience bank.
+
+**Two questions. Two stores.**
 - **Verified knowledge** (ChromaDB): the organization's documents and knowledge.
 - **Experience** (Hindsight/pgvector): what each agent has learned from earlier work, kept in its own bank.
 
