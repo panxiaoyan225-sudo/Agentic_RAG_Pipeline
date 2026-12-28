@@ -1,6 +1,6 @@
 # Beyond RAG: The Dual-Store Agentic System
 
-**From task execution to knowledge- and experience-informed agents.**
+**From task executors to knowledge-and-experience informed agents.**
 
 ## Where this started
 
